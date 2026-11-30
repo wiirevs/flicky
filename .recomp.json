@@ -1,0 +1,22 @@
+{
+  "game": "Flicky",
+  "wikidata": "Q593781",
+  "original": [
+    {
+      "region": "World",
+      "revision": "128k Version, 315-5051 (MAME: flicky)"
+    }
+  ],
+  "system": "Arcade",
+  "type": "recomp",
+  "status": "released",
+  "targets": ["Wii"],
+  "toolchain": "WiiRevs",
+  "project": "Flicky for Wii",
+  "approach": "The encrypted main Z80 and the sound Z80 programs statically translated to C; the System 1 video, collision RAM and two SN76489s recreated in C on the Wii",
+  "notes": "Runs natively on a real Wii, launched with the Homebrew Channel. One or two players taking turns; sideways Wii Remote, Classic Controller and GameCube controller; high scores saved; free play.",
+  "tags": ["sega", "platform", "wii"],
+  "maintainers": [{ "name": "WiiRevs", "link": "https://wiirevs.com" }],
+  "links": [{ "label": "WiiRevs", "url": "https://wiirevs.com" }],
+  "launchers": [{ "path": "flicky.zip", "in": "release", "format": "zip" }]
+}

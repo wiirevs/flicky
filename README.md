@@ -25,7 +25,7 @@ If any ROM files are missing or wrong, the game says so when it starts.
 
 ## Controls
 
-Hold the Wii Remote sideways: the D-pad moves, 1 or 2 flaps, + starts, A starts a two-player game and - adds a coin. A Classic Controller or a GameCube controller moves with the stick or the D-pad: A, B, X or Y flaps, + (Start on the GameCube controller) starts, L starts a two-player game and - (Z) adds a coin. HOME (R on the GameCube controller) opens the menu: free play, coinage, lives, bonus life, difficulty, controls and buttons, sound, picture and scanlines.
+Hold the Wii Remote sideways: the D-pad moves, 1 or 2 flaps, + starts, A starts a two-player game and - adds a coin. A Classic Controller or a GameCube controller moves with the stick or the D-pad: A, B, X or Y flaps, + (Start on the GameCube controller) starts, L starts a two-player game and - (R) adds a coin. HOME (Z on the GameCube controller) opens the menu: free play, coinage, lives, bonus life, difficulty, controls and buttons, sound, video (the console's own mode or 240p), picture and scanlines.
 
 In a two-player game the players take turns: player 1 uses the first controller and player 2 the second, and with only one controller both players share it. High scores are saved.
 

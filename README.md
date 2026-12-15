@@ -29,6 +29,10 @@ Hold the Wii Remote sideways: the D-pad moves, 1 or 2 flaps, + starts, A starts 
 
 In a two-player game the players take turns: player 1 uses the first controller and player 2 the second, and with only one controller both players share it. High scores are saved.
 
+## Don't redistribute or repackage
+
+Only download WiiRevs releases from this repo's [Releases](../../releases/latest) page or via the [WiiRevs Pit Lane](https://github.com/wiirevs/pitlane) app. The files can't be redistributed or repackaged, so don't share copies, put them in other packs, collections or channel/forwarder injects, or modify the release. We can only help with official releases installed as described above, and a copy from elsewhere may be an old release whose bugs are fixed in the latest release.
+
 ## Feedback
 
 Found a problem or have a question? Use [Issues](../../issues) or [Discussions](../../discussions).
